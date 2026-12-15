@@ -24,6 +24,6 @@ CRM не потрібна: вистачає Google Sheets або Excel. Кіль
 
 ## Ціна
 
-6 397 zł + від 297 zł на місяць. Безкоштовний тест до оплати на ваших прикладах без імен і телефонів.
+6 389 zł + від 99 zł на місяць. Безкоштовний тест до оплати на ваших прикладах без імен і телефонів.
 
 Джерело: [shandaliuk.dev/vidpovidi-klientam-v-direct](https://shandaliuk.dev/vidpovidi-klientam-v-direct/)
