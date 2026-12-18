@@ -9,6 +9,6 @@ Examples of Telegram bots set up by Serhii Shandaliuk ([shandaliuk.dev](https://
 
 The last three: one process turnkey 6 389 zł + support from 99 zł a month. Free test on your own data before payment.
 
-Try the demo: [t.me/shandaliuk_demo_bot](https://t.me/shandaliuk_demo_bot?start=teplodim--hero). Contact: [Telegram](https://t.me/serhii_shandaliuk). Details in Ukrainian: [docs/](docs/).
+Try the bot of the made-up TeploDim heater shop: [open it in Telegram](https://t.me/shandaliuk_demo_bot?start=teplodim--hero). Contact: [Telegram](https://t.me/serhii_shandaliuk). Details in Ukrainian: [docs/](docs/).
 
 Text: [CC BY 4.0](LICENSE). Source: shandaliuk.dev, checked 15.12.2026.

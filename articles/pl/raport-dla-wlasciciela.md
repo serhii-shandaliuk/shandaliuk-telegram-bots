@@ -44,7 +44,7 @@ Można ręcznie: co rano otwierać panele i przepisywać liczby. To 20–30 minu
 
 Można automatycznie. Analityk AI łączy się z Twoimi systemami z dostępem tylko do odczytu, liczy liczby kodem i wysyła raport o 8:00. Poranny raport jest w każdym pakiecie, od 996 zł. Co dokładnie obejmuje każdy pakiet, rozpisałem w artykule [Ile kosztuje asystent AI dla firmy w Polsce](https://shandaliuk.dev/pl/blog/ai-asystent-cena/).
 
-[Zapytaj sklep demo na Telegramie](https://t.me/shandaliuk_demo_bot?start=teplodim--blog-raport)
+[Zapytaj bota sklepu „TeploDim” na Telegramie](https://t.me/shandaliuk_demo_bot?start=teplodim--blog-raport)
 
 ## Pytania
 

@@ -37,7 +37,7 @@ W analityku liczby liczy kod, a nie AI. AI tylko rozumie, o co pytasz, i wybiera
 
 Przykład, jak wygląda codzienny raport analityka: [Codzienny raport dla właściciela o 8:00](https://shandaliuk.dev/pl/blog/raport-dla-wlasciciela/).
 
-[Zapytaj sklep demo na Telegramie](https://t.me/shandaliuk_demo_bot?start=teplodim--blog-chatbot)
+[Zapytaj bota sklepu „TeploDim” na Telegramie](https://t.me/shandaliuk_demo_bot?start=teplodim--blog-chatbot)
 
 ## Pytania
 
@@ -51,7 +51,7 @@ Nie, celowo. Analityk widzi finanse firmy, dlatego korzystają z niego tylko oso
 
 ### Od czego zacząć, jeśli nie mam pewności?
 
-Od sklepu demo na Telegramie i rozmowy do 30 minut. Powiem, co z tych dwóch da Ci więcej.
+Od bota sklepu „TeploDim” na Telegramie i rozmowy do 30 minut. Powiem, co z tych dwóch da Ci więcej.
 
 **Autor:** Serhii Shandaliuk, programista, podłączam asystentów AI do danych firm w Polsce. Aktualizacja 18.12.2026.
 

@@ -17,6 +17,6 @@
 
 ## Готовий приклад
 
-Вигаданий магазин «ТеплоДім»: спитайте «скільки продали вчора?» текстом або голосом → [t.me/shandaliuk_demo_bot](https://t.me/shandaliuk_demo_bot?start=teplodim--hero)
+Вигаданий магазин «ТеплоДім»: спитайте «скільки продали вчора?» текстом або голосом → [бот у Telegram](https://t.me/shandaliuk_demo_bot?start=teplodim--hero)
 
 Джерело: [shandaliuk.dev/demo](https://shandaliuk.dev/demo/)

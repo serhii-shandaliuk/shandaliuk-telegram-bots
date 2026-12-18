@@ -32,7 +32,7 @@ Faktura VAT від JDG, у злотих або євро.
 
 ## Як почати
 
-1. Подивіться приклад у Telegram: вигаданий магазин «ТеплоДім», спитайте «скільки продали вчора?» → [t.me/shandaliuk_demo_bot](https://t.me/shandaliuk_demo_bot?start=teplodim--hero)
+1. Подивіться приклад у Telegram: вигаданий магазин «ТеплоДім», спитайте «скільки продали вчора?» → [бот у Telegram](https://t.me/shandaliuk_demo_bot?start=teplodim--hero)
 2. Або замовте демо на своєму Instagram чи сайті: [shandaliuk.dev/demo](https://shandaliuk.dev/demo/)
 3. Розмова до 30 хвилин, після неї ви знаєте ціну і строк. Написати: [Telegram](https://t.me/serhii_shandaliuk)
 

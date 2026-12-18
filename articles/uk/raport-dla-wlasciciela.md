@@ -44,7 +44,7 @@
 
 Можна автоматично. AI-аналітик підключається до ваших систем з доступом тільки на читання, рахує цифри кодом і надсилає звіт о 8:00. Ранкова перевірка є в усіх тарифах, від 996 zł. Що саме входить у кожен тариф, я розписав у статті [Скільки коштує AI-помічник для фірми в Польщі](https://shandaliuk.dev/blog/ai-asystent-cena/).
 
-[Спитати демо-магазин у Telegram](https://t.me/shandaliuk_demo_bot?start=teplodim--blog-raport)
+[Спитати бота магазину «ТеплоДім» у Telegram](https://t.me/shandaliuk_demo_bot?start=teplodim--blog-raport)
 
 ## Питання
 

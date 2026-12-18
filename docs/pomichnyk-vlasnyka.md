@@ -35,6 +35,6 @@ Allegro, BaseLinker, WooCommerce, Shopify, PrestaShop, Fakturownia, inFakt, KSeF
 
 Старт 996 zł + від 99 zł/міс, Бізнес 2 988 zł + від 99 zł/міс, Уся фірма 6 389 zł + від 99 zł/міс. У щомісячну оплату входять сервер, оплата AI, ранкове повідомлення і правки.
 
-Приклад: [t.me/shandaliuk_demo_bot](https://t.me/shandaliuk_demo_bot?start=teplodim--hero) (магазин «ТеплоДім» вигаданий, дані придумані).
+Приклад: [бот магазину «ТеплоДім» у Telegram](https://t.me/shandaliuk_demo_bot?start=teplodim--hero) (магазин «ТеплоДім» вигаданий, дані придумані).
 
 Джерело: [shandaliuk.dev](https://shandaliuk.dev/)
