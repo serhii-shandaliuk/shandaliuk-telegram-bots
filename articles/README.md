@@ -11,6 +11,7 @@ Copies of articles published on the website, each with a link to the original.
 - [iPhone and iPad: update to 27.3.1, the flaw is already being used](en/news-iphone-ipad-update-cisa-kev-1224.md)
 - [Livewire security hole: find out if your website is affected](en/news-livewire-critical-flaw-website-update-1230.md)
 - [PHP 8.2 support is ending: what to check on your website](en/news-php-8-2-security-support-ends-1231.md)
+- [Zoho data leak: check payment details before you pay](en/news-zoho-breach-fake-invoice-risk-0101.md)
 - [What is a CRM system for a small business](en/shcho-take-crm.md)
 
 ## PL
@@ -33,5 +34,6 @@ Copies of articles published on the website, each with a link to the original.
 - [iPhone та iPad: оновіть до 27.3.1, вразливість уже використовують](uk/news-iphone-ipad-update-cisa-kev-1224.md)
 - [Критична вразливість Livewire: перевірте свій сайт](uk/news-livewire-critical-flaw-website-update-1230.md)
 - [Підтримка PHP 8.2 завершується: що перевірити на своєму сайті](uk/news-php-8-2-security-support-ends-1231.md)
+- [Витік у Zoho: перевіряйте рахунки перед оплатою](uk/news-zoho-breach-fake-invoice-risk-0101.md)
 - [Щоденний звіт власнику: продажі, борги й склад о 8:00](uk/raport-dla-wlasciciela.md)
 - [Що таке CRM-система простими словами](uk/shcho-take-crm.md)
